@@ -1,0 +1,237 @@
+[
+  {
+    "name": "Smart Glass",
+    "bgTheme": "@drawable/bg_theme_glass",
+    "title": {
+      "titleEn": "Smart Glass",
+      "titleKh": "កញ្ចក់",
+      "titleCh": "智镜",
+      "titleLao": "Smart Glass"
+    },
+    "child": [
+      {
+        "name": "Dynamic",
+        "bgChildTheme": "@drawable/bg_theme_dynamic",
+        "bgChildThemeSelected": "@drawable/bg_main_theme_glass_blue",
+        "dotColor": "#C79C2D"
+      },
+      {
+        "name": "Dynamic",
+        "bgChildTheme": "@drawable/bg_theme_glass",
+        "bgChildThemeSelected": "@drawable/bg_main_theme_glass_gold",
+        "dotColor": "#FFBB86FC"
+      },
+
+      {
+        "name": "Dynamic",
+        "bgChildTheme": "@drawable/bg_theme_modern",
+        "bgChildThemeSelected": "@drawable/bg_theme_linear",
+        "dotColor": "#F44336"
+      },
+      {
+        "name": "Dynamic",
+        "bgChildTheme": "@drawable/bg_theme_glass",
+        "bgChildThemeSelected": "@drawable/bg_main_theme_glass_gold",
+        "dotColor": "#03A9F4"
+      },
+      {
+        "name": "Dynamic",
+        "bgChildTheme": "@drawable/bg_theme_dynamic",
+        "bgChildThemeSelected": "@drawable/bg_main_theme_glass_blue",
+        "dotColor": "#C79C2D"
+      },
+      {
+        "name": "Dynamic",
+        "bgChildTheme": "@drawable/bg_theme_modern",
+        "bgChildThemeSelected": "@drawable/bg_main_theme_glass_gold",
+        "dotColor": "#F44336"
+      }
+    ]
+  },
+  {
+    "name": "Dynamic",
+    "bgTheme": "@drawable/bg_theme_dynamic",
+    "title": {
+      "titleEn": "Dynamic",
+      "titleKh": "ឌីណាមិច",
+      "titleCh": "智镜",
+      "titleLao": "Dynamic"
+    },
+    "child": [
+      {
+        "name": "Dynamic",
+        "bgChildTheme": "@drawable/bg_theme_glass",
+        "bgChildThemeSelected": "@drawable/bg_main_theme_glass_gold",
+        "dotColor": "#FFBB86FC"
+      },
+      {
+        "name": "Dynamic",
+        "bgChildTheme": "@drawable/bg_theme_dynamic",
+        "bgChildThemeSelected": "@drawable/bg_main_theme_glass_blue",
+        "dotColor": "#C79C2D"
+      },
+      {
+        "name": "Dynamic",
+        "bgChildTheme": "@drawable/bg_theme_modern",
+        "bgChildThemeSelected": "@drawable/bg_theme_linear",
+        "dotColor": "#F44336"
+      }
+    ]
+  },
+  {
+    "name": "Modern",
+    "bgTheme": "@drawable/bg_theme_modern",
+    "title": {
+      "titleEn": "Modern",
+      "titleKh": "ទំនើប",
+      "titleCh": "智镜",
+      "titleLao": "Modern"
+    },
+    "child": [
+      {
+        "name": "Dynamic",
+        "bgChildTheme": "@drawable/bg_theme_dynamic",
+        "bgChildThemeSelected": "@drawable/bg_main_theme_glass_blue",
+        "dotColor": "#C79C2D"
+      },
+      {
+        "name": "Dynamic",
+        "bgChildTheme": "@drawable/bg_theme_modern",
+        "bgChildThemeSelected": "@drawable/bg_theme_linear",
+        "dotColor": "#F44336"
+      }
+    ]
+  },
+  {
+    "name": "Smart Glass",
+    "bgTheme": "@drawable/bg_theme_glass",
+    "title": {
+      "titleEn": "Smart Glass",
+      "titleKh": "កញ្ចក់",
+      "titleCh": "智镜",
+      "titleLao": "Smart Glass"
+    },
+    "child": [
+      {
+        "name": "Dynamic",
+        "bgChildTheme": "@drawable/bg_theme_glass",
+        "bgChildThemeSelected": "@drawable/bg_main_theme_glass_gold",
+        "dotColor": "#FFBB86FC"
+      }
+    ]
+  },
+  {
+    "name": "Dynamic",
+    "bgTheme": "@drawable/bg_theme_dynamic",
+    "title": {
+      "titleEn": "Dynamic",
+      "titleKh": "ឌីណាមិច",
+      "titleCh": "智镜",
+      "titleLao": "Dynamic"
+    },
+    "child": [
+      {
+        "name": "Dynamic",
+        "bgChildTheme": "@drawable/bg_theme_glass",
+        "bgChildThemeSelected": "@drawable/bg_main_theme_glass_gold",
+        "dotColor": "#FFBB86FC"
+      },
+      {
+        "name": "Dynamic",
+        "bgChildTheme": "@drawable/bg_theme_dynamic",
+        "bgChildThemeSelected": "@drawable/bg_main_theme_glass_blue",
+        "dotColor": "#C79C2D"
+      }
+    ]
+  },
+  {
+    "name": "Modern",
+    "bgTheme": "@drawable/bg_theme_modern",
+    "title": {
+      "titleEn": "Modern",
+      "titleKh": "ទំនើប",
+      "titleCh": "智镜",
+      "titleLao": "Modern"
+    },
+    "child": [
+      {
+        "name": "Dynamic",
+        "bgChildTheme": "@drawable/bg_theme_dynamic",
+        "bgChildThemeSelected": "@drawable/bg_main_theme_glass_blue",
+        "dotColor": "#C79C2D"
+      },
+      {
+        "name": "Dynamic",
+        "bgChildTheme": "@drawable/bg_theme_modern",
+        "bgChildThemeSelected": "@drawable/bg_main_theme_glass_gold",
+        "dotColor": "#F44336"
+      }
+    ]
+  },
+  {
+    "name": "Smart Glass",
+    "bgTheme": "@drawable/bg_theme_glass",
+    "title": {
+      "titleEn": "Smart Glass",
+      "titleKh": "កញ្ចក់",
+      "titleCh": "智镜",
+      "titleLao": "Smart Glass"
+    },
+    "child": [
+      {
+        "name": "Dynamic",
+        "bgChildTheme": "@drawable/bg_theme_glass",
+        "bgChildThemeSelected": "@drawable/bg_main_theme_glass_gold",
+        "dotColor": "#FFBB86FC"
+      },
+      {
+        "name": "Dynamic",
+        "bgChildTheme": "@drawable/bg_theme_dynamic",
+        "bgChildThemeSelected": "@drawable/bg_main_theme_glass_blue",
+        "dotColor": "#C79C2D"
+      }
+    ]
+  },
+  {
+    "name": "Dynamic",
+    "bgTheme": "@drawable/bg_theme_dynamic",
+    "title": {
+      "titleEn": "Dynamic",
+      "titleKh": "ឌីណាមិច",
+      "titleCh": "智镜",
+      "titleLao": "Dynamic"
+    },
+    "child": [
+      {
+        "name": "Dynamic",
+        "bgChildTheme": "@drawable/bg_theme_glass",
+        "bgChildThemeSelected": "@drawable/bg_main_theme_glass_gold",
+        "dotColor": "#FFBB86FC"
+      },
+      {
+        "name": "Dynamic",
+        "bgChildTheme": "@drawable/bg_theme_dynamic",
+        "bgChildThemeSelected": "@drawable/bg_main_theme_glass_blue",
+        "dotColor": "#C79C2D"
+      }
+    ]
+  },
+  {
+    "name": "Modern",
+    "bgTheme": "@drawable/bg_theme_modern",
+    "title": {
+      "titleEn": "Modern",
+      "titleKh": "ទំនើប",
+      "titleCh": "智镜",
+      "titleLao": "Modern"
+    },
+    "child": [
+      {
+        "name": "Dynamic",
+        "bgChildTheme": "@drawable/bg_theme_dynamic",
+        "bgChildThemeSelected": "@drawable/bg_main_theme_glass_blue",
+        "dotColor": "#C79C2D"
+      }
+    ]
+  }
+]
